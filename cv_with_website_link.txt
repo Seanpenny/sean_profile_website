@@ -1,0 +1,38 @@
+SEAN PENNY - SOFTWARE ENGINEER & DEVELOPER
+
+Contact Information:
+Email: [Your Email]
+Phone: [Your Phone]
+LinkedIn: [Your LinkedIn]
+Portfolio Website: http://localhost:8080
+
+PROFESSIONAL SUMMARY:
+Passionate software developer with expertise in full-stack development, 
+mobile applications, and process automation. Creating innovative solutions 
+that drive business growth and efficiency.
+
+TECHNICAL SKILLS:
+- Programming Languages: Java, C#, Python, Flutter, HTML/CSS, JavaScript
+- Databases: MySQL
+- Development Tools: [Add your tools]
+- Frameworks: [Add your frameworks]
+
+EXPERIENCE:
+[Your work experience details]
+
+EDUCATION:
+[Your education details]
+
+PROJECTS:
+[Your project details]
+
+---
+Note: To view my interactive portfolio with live demos and detailed project information, 
+please visit: http://localhost:8080
+
+This link will show my complete portfolio including:
+- Interactive project demonstrations
+- Detailed case studies
+- Contact form for direct communication
+- Downloadable resume and project files
+

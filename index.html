@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Sean Penny - Software Engineer & Developer</title>
+	<link rel="stylesheet" href="style.css">
+	<!-- Boxicons link -->
+	<link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+	<!-- Remix icon link -->
+	<link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet"/>
+	<!-- Google font link --> 
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Kenia&display=swap" rel="stylesheet">
+	<!-- AOS Animation Library -->
+	<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+		<!-- Floating Navigation -->
+		<nav class="floating-nav">
+			<div class="nav-container">
+				<div class="nav-logo">
+					<span class="logo-text">SP</span>
+				</div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+				<div class="nav-toggle">
+					<span></span>
+					<span></span>
+					<span></span>
+				</div>
+			</div>
+		</nav>
+        <!-- Direct Portfolio Test Link -->
+        <div style="width:100%;text-align:center;margin:1em 0;">
+            <a href="portfolio-test.html" target="_blank" style="padding:0.75em 1.5em;background:#007bff;color:#fff;border-radius:6px;text-decoration:none;font-weight:600;">Open Portfolio Test Page</a>
+        </div>
+        <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="particles"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text" data-aos="fade-up" data-aos-delay="200">
+                <div class="typing-container">
+                    <h1 class="hero-title">
+                        <span class="greeting">Hello, I'm</span>
+                        <span class="name">Sean Penny</span>
+                    </h1>
+                    <div class="typing-text">
+                        <span class="static-text">I'm a </span>
+                        <span class="dynamic-text" id="typing-text"></span>
+                        <span class="cursor">|</span>
+                    </div>
+                </div>
+                <p class="hero-description">
+                    Passionate software developer with expertise in full-stack development, 
+                    mobile applications, and process automation. Creating innovative solutions 
+                    that drive business growth and efficiency.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="400">
+                <div class="code-window">
+                    <div class="window-header">
+                        <div class="window-controls">
+                            <span class="control red"></span>
+                            <span class="control yellow"></span>
+                            <span class="control green"></span>
+                        </div>
+                        <span class="file-name">sean_penny.js</span>
+                    </div>
+                    <div class="code-content">
+                        <pre><code>
+class SeanPenny {
+  constructor() {
+    this.name = "Sean Penny";
+    this.role = "Software Engineer";
+    this.skills = [
+      "Java", "C#", "Python", "Flutter",
+      "HTML/CSS", "JavaScript", "MySQL"
+    ];
+  }
+  
+  develop() {
+    return "Innovative Solutions";
+  }
+  
+  automate() {
+    return "Process Optimization";
+  }
+}
+                        </code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                <p class="section-subtitle">Get to know the developer behind the code</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="image-container">
+                        <img src="assets/images/circle-5090539_1280.jpg" alt="Sean Penny" class="profile-image">
+                        <div class="image-overlay">
+                            <div class="tech-stack">
+                                <span class="tech-item">Java</span>
+                                <span class="tech-item">Flutter</span>
+                                <span class="tech-item">Python</span>
+                                <span class="tech-item">C#</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <div class="about-summary">
+                        <h3>Passionate Software Developer</h3>
+                        <p>
+                            I'm a dedicated software developer with a strong foundation in the development lifecycle, 
+                            driven by a love for learning and growth. Proficient in analyzing and solving complex challenges, 
+                            with experience applying Agile methodologies to deliver innovative solutions.
+                        </p>
+                        <p>
+                            Adaptable across various technologies, I'm eager to collaborate and continuously refine my skills 
+                            in web development and software engineering.
+                        </p>
+                    </div>
+                    <div class="skills-section">
+                        <h4>Technical Skills</h4>
+                        <div class="skills-grid">
+                            <div class="skill-category">
+                                <h5>Back-End Development</h5>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">Java</span>
+                                    <span class="skill-tag">C#</span>
+                                    <span class="skill-tag">Visual Basic</span>
+                                    <span class="skill-tag">Python</span>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h5>Front-End Development</h5>
+                                <div class="skill-tags">
+                                    <span class="skill-tag">HTML/CSS</span>
+                                    <span class="tech-tag">Flutter</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                </div>
+                            </div>
+                            <div class="skill-category">
+                                <h5>Additional Skills</h5>
+                                <div class="skill-tags">
+                                    <span class="tech-tag">MySQL</span>
+                                    <span class="tech-tag">SDLC</span>
+                                    <span class="tech-tag">Agile</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="ri-phone-line"></i>
+                            <span>0683237489</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="ri-mail-line"></i>
+                            <span>pennpenny80@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="ri-linkedin-box-line"></i>
+                            <a href="https://www.linkedin.com/in/sean-penny-0ba173252/" target="_blank">Sean Penny | LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">My <span class="highlight">Services</span></h2>
+                <p class="section-subtitle">Comprehensive software solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100" data-service="mobile">
+                    <div class="service-icon">
+                        <img src="icons8-android-48.svg" alt="Mobile Development">
+                    </div>
+                    <h3>Mobile Applications</h3>
+                    <p>Native Android development and cross-platform solutions with Flutter/Dart</p>
+                    <div class="service-features">
+                        <span class="feature">Native Android</span>
+                        <span class="feature">Flutter/Dart</span>
+                        <span class="feature">Cross-platform</span>
+                    </div>
+                    <div class="service-arrow">
+                        <i class="ri-arrow-right-line"></i>
+                    </div>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200" data-service="automation">
+                    <div class="service-icon">
+                        <img src="icons8-process-50.png" alt="Automation">
+                    </div>
+                    <h3>Process Automation</h3>
+                    <p>Custom software solutions and automation for streamlined business operations</p>
+                    <div class="service-features">
+                        <span class="feature">Visual Basic</span>
+                        <span class="feature">MySQL Integration</span>
+                        <span class="feature">Excel Export</span>
+                    </div>
+                    <div class="service-arrow">
+                        <i class="ri-arrow-right-line"></i>
+                    </div>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300" data-service="web">
+                    <div class="service-icon">
+                        <img src="icons8-web-development-64.png" alt="Web Development">
+                    </div>
+                    <h3>Web Applications</h3>
+                    <p>Dynamic websites and web applications with modern technologies</p>
+                    <div class="service-features">
+                        <span class="feature">React</span>
+                        <span class="feature">Node.js</span>
+                        <span class="feature">E-commerce</span>
+                    </div>
+                    <div class="service-arrow">
+                        <i class="ri-arrow-right-line"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Service Detail Pages -->
+    <div id="service-details" class="service-details-overlay">
+        <div class="service-details-container">
+            <div class="service-details-header">
+                <button class="close-btn" onclick="closeServiceDetails()">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+            <div id="mobile-details" class="service-detail-content">
+                <h2>Mobile Application Development</h2>
+                <div class="project-showcase">
+                    <div class="project-item">
+                        <h3>Delivery Mobile App</h3>
+                        <p>Cross-platform app for cannabis delivery service with admin panel</p>
+                        <div class="tech-used">
+                            <span class="tech-badge">Flutter</span>
+                            <span class="tech-badge">Dart</span>
+                            <span class="tech-badge">Admin Panel</span>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <h3>Gym Management System</h3>
+                        <p>User check-ins and membership tracking with scanner technology</p>
+                        <div class="tech-used">
+                            <span class="tech-badge">Mobile App</span>
+                            <span class="tech-badge">Scanner Integration</span>
+                            <span class="tech-badge">Staff Portal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="automation-details" class="service-detail-content">
+                <h2>Process Automation & Custom Software</h2>
+                <div class="project-showcase">
+                    <div class="project-item">
+                        <h3>Departmental Process Automation</h3>
+                        <p>Visual Basic app for automating departmental processes</p>
+                        <div class="tech-used">
+                            <span class="tech-badge">Visual Basic</span>
+                            <span class="tech-badge">MySQL</span>
+                            <span class="tech-badge">Excel Export</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="web-details" class="service-detail-content">
+                <h2>Web Development & Applications</h2>
+                <div class="project-showcase">
+                    <div class="project-item">
+                        <h3>JobHunt AI Agent</h3>
+                        <p>AI-powered desktop and web application for automating job search, CV customization, and application tracking</p>
+                        <div class="tech-used">
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">AI Integration</span>
+                            <span class="tech-badge">API Integration</span>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <h3>Restaurant E-Commerce</h3>
+                        <p>Dynamic menu management with Stripe payment integration</p>
+                        <div class="tech-used">
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Stripe API</span>
+                            <span class="tech-badge">Dynamic Menu</span>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <h3>Portfolio Website</h3>
+                        <p>Personal portfolio with React frontend and Node.js backend</p>
+                        <div class="tech-used">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">Contact Forms</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">My <span class="highlight">Portfolio</span></h2>
+                <p class="section-subtitle">Showcasing my best work and achievements</p>
+                <a href="portfolio.html" class="btn btn-primary" style="margin-top: 1.5rem;">View All Projects</a>
+            </div>
+            <div class="portfolio-carousel">
+                <div class="carousel-container with-side-controls">
+                    <button class="carousel-nav prev" onclick="moveCarousel(-1)">
+                        <i class="ri-arrow-left-line"></i>
+                    </button>
+                    <div class="carousel-track">
+                        <div class="portfolio-item" data-aos="fade-up" data-aos-delay="100" data-project="jobhunt">
+                            <div class="portfolio-image" onclick="openProjectModal('jobhunt')" style="cursor:pointer;">
+                                <img src="assets/images/ai jobunt.png" alt="JobHunt AI Agent Splash Screen">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-links">
+                                        <a href="https://github.com/Seanpenny/job-hunt-ai-copilot" target="_blank" rel="noopener" class="portfolio-link"><i class="ri-github-fill"></i></a>
+                                        <a href="#" class="portfolio-link"><i class="ri-external-link-line"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="portfolio-content">
+                                <h3>JobHunt AI Agent</h3>
+                                <p>AI-powered desktop and web application that automates job search, generates tailored CVs and cover letters, and tracks applications</p>
+                                <div class="portfolio-tech">
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">AI/ML</span>
+                                    <span class="tech-tag">API Integration</span>
+                                    <span class="tech-tag">Dashboard</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-item" data-aos="fade-up" data-aos-delay="200" data-project="bradzink">
+                            <div class="portfolio-image" onclick="openProjectModal('bradzink')" style="cursor:pointer;">
+                                <img src="assets/images/setting page.png" alt="Bradz Ink Mobile App">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-links">
+                                        <a href="#" class="portfolio-link"><i class="ri-github-fill"></i></a>
+                                        <a href="#" class="portfolio-link"><i class="ri-external-link-line"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="portfolio-content">
+                                <h3>Bradz Ink Mobile App</h3>
+                                <p>Mobile application for tattoo parlor with booking and gallery features</p>
+                                <div class="portfolio-tech">
+                                    <span class="tech-tag">Flutter</span>
+                                    <span class="tech-tag">Dart</span>
+                                    <span class="tech-tag">Mobile UI/UX</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-item" data-aos="fade-up" data-aos-delay="300" data-project="burgerpalace">
+                            <div class="portfolio-image" onclick="openProjectModal('burgerpalace')" style="cursor:pointer;">
+                                <img src="assets/images/sign up.png" alt="Burger Palace Mobile App">
+                                <div class="portfolio-overlay">
+                                    <div class="portfolio-links">
+                                        <a href="#" class="portfolio-link"><i class="ri-github-fill"></i></a>
+                                        <a href="#" class="portfolio-link"><i class="ri-external-link-line"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="portfolio-content">
+                                <h3>Burger Palace Mobile App</h3>
+                                <p>Food delivery mobile application with menu and ordering system</p>
+                                <div class="portfolio-tech">
+                                    <span class="tech-tag">Flutter</span>
+                                    <span class="tech-tag">Food Delivery</span>
+                                    <span class="tech-tag">Payment Integration</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-nav next" onclick="moveCarousel(1)">
+                        <i class="ri-arrow-right-line"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Project Detail Modal -->
+    <div id="projectModal" class="project-modal">
+        <div class="project-modal-content">
+                        <!-- JobHunt AI Agent Project Detail -->
+                        <div id="jobhunt-detail" class="project-detail">
+                            <div class="project-hero">
+                                <h2>JobHunt AI Agent</h2>
+                                <p class="project-subtitle">AI-powered Job Search & Application Automation</p>
+                                <div class="project-tech-stack">
+                                    <span class="tech-badge">JavaScript</span>
+                                    <span class="tech-badge">Python</span>
+                                    <span class="tech-badge">AI/ML</span>
+                                    <span class="tech-badge">API Integration</span>
+                                    <span class="tech-badge">Dashboard</span>
+                                </div>
+                                <div class="project-links" style="margin-top: 1rem;">
+                                    <a href="https://github.com/Seanpenny/job-hunt-ai-copilot" target="_blank" rel="noopener" class="portfolio-link" style="font-size:1.2rem;display:inline-flex;align-items:center;gap:0.5em;">
+                                        <i class="ri-github-fill"></i> View on GitHub
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-showcase">
+                                <div class="image-carousel-container">
+                                    <div class="image-carousel">
+                                        <div class="carousel-slide active" data-slide="0">
+                                                <img src="assets/images/sign up.png" alt="Splash Screen">
+                                            <div class="slide-description">
+                                                <h4>Splash Screen</h4>
+                                                <p>Welcome screen showcasing JobHunt AI Agent branding and a modern interface.</p>
+                                            </div>
+                                        </div>
+                                        <div class="carousel-slide" data-slide="1">
+                                            <img src="assets/images/home_screen.png" alt="Home Screen">
+                                            <div class="slide-description">
+                                                <h4>Home Screen</h4>
+                                                <p>Main dashboard showing aggregated job listings from multiple sources.</p>
+                                            </div>
+                                        </div>
+                                        <div class="carousel-slide" data-slide="2">
+                                            <img src="assets/images/cv_genrating.png" alt="CV Generation">
+                                            <div class="slide-description">
+                                                <h4>CV Generation</h4>
+                                                <p>Automatically generates tailored, professional CVs for each job application.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-controls">
+                                        <button class="carousel-nav prev" onclick="rotateCarousel(-1)">
+                                            <i class="ri-arrow-left-line"></i>
+                                        </button>
+                                        <button class="carousel-nav next" onclick="rotateCarousel(1)">
+                                            <i class="ri-arrow-right-line"></i>
+                                        </button>
+                                    </div>
+                                    <div class="carousel-indicators">
+                                        <span class="indicator active" onclick="goToSlide(0)"></span>
+                                        <span class="indicator" onclick="goToSlide(1)"></span>
+                                        <span class="indicator" onclick="goToSlide(2)"></span>
+                                    </div>
+                                </div>
+                                <div class="project-features">
+                                    <h3>Key Features</h3>
+                                    <div class="features-grid">
+                                        <div class="feature-item">
+                                            <i class="ri-search-line"></i>
+                                            <h4>Job Aggregation</h4>
+                                            <p>Aggregates job listings from multiple sources</p>
+                                        </div>
+                                        <div class="feature-item">
+                                            <i class="ri-brain-line"></i>
+                                            <h4>AI Matching</h4>
+                                            <p>Matches jobs to your skills and scores their fit</p>
+                                        1|                                        </div>
+   1|                                        <div class="feature-item">
+   1|                                            <i class="ri-file-text-line"></i>
+   1|                                            <h4>CV & Cover Letter Generation</h4>
+   1|                                            <p>Creates tailored, professional documents for each job</p>
+   1|                                        </div>
+   1|                                        <div class="feature-item">
+   1|                                            <i class="ri-dashboard-line"></i>
+   1|                                            <h4>Application Tracking</h4>
+   1|                                            <p>Dashboard to track all applications</p>
+   1|                                        </div>
+   1|                                        <div class="feature-item">
+   1|                                            <i class="ri-download-line"></i>
+   1|                                            <h4>Download Options</h4>
+   1|                                            <p>Download CVs as PDF, Word, or copy to clipboard</p>
+   1|                                        </div>
+   1|                                    </div>
+   1|                                </div>
+   1|                            </div>
+   1|                        </div>
+   1|            <div class="project-modal-header">
+   1|                <button class="modal-close-btn" id="modalCloseBtn" onclick="closeProjectModal()">
+   1|                    <i class="ri-close-line"></i>
+   1|                </button>
+   1|            </div>
+   1|            <!-- Bradz Ink Project Detail -->
+   1|            <div id="bradzink-detail" class="project-detail">
+   1|                <div class="project-hero">
+   1|                    <h2>Bradz Ink Mobile App</h2>
+   1|                    <p class="project-subtitle">Tattoo Parlor Mobile Application</p>
+   1|                    <div class="project-tech-stack">
+   1|                        <span class="tech-badge">Flutter</span>
+   1|                        <span class="tech-badge">Dart</span>
+   1|                        <span class="tech-badge">Firebase</span>
+   1|                        <span class="tech-badge">Mobile UI/UX</span>
+   1|                    </div>
+   1|                </div>
+   1|                <div class="project-showcase">
+   1|                    <div class="image-carousel-container">
+   1|                        <div class="image-carousel">
+   1|                            <div class="carousel-slide active" data-slide="0">
+   1|                                    <img src="assets/images/cvp.png" alt="Splash Screen">
+   1|                                <div class="slide-description">
+   1|                                    <h4>Splash Screen</h4>
+   1|                                    <p>Welcoming screen with Bradz Ink branding and logo animation</p>
+   1|                                </div>
+   1|                            </div>
+   1|                            <div class="carousel-slide" data-slide="1">
+   1|                                <img src="assets/images/sign up.png" alt="Settings Page">
+   1|                                <div class="slide-description">
+   1|                                    <h4>Settings Page</h4>
+   1|                                    <p>User preferences and app configuration options</p>
+   1|                                </div>
+   1|                            </div>
+   1|                            <div class="carousel-slide" data-slide="2">
+   1|                                <img src="assets/images/MANAVLOGO.png" alt="Home Page">
+   1|                                <div class="slide-description">
+   1|                                    <h4>Home Page</h4>
+   1|                                    <p>Main dashboard with featured tattoos and artist profiles</p>
+   1|                                </div>
+   1|                            </div>
+   1|                            <div class="carousel-slide" data-slide="3">
+   1|                                <img src="assets/images/cvp.png" alt="Gallery Page">
+   1|                                <div class="slide-description">
+   1|                                    <h4>Gallery Page</h4>
+   1|                                    <p>Portfolio of completed tattoo work and designs</p>
+   1|                                </div>
+   1|                            </div>
+   1|                            <div class="carousel-slide" data-slide="4">
+   1|                                <img src="assets/images/circle-5090539_1280.jpg" alt="Booking Page">
+   1|                                <div class="slide-description">
+   1|                                    <h4>Booking Page</h4>
+   1|                                    <p>Appointment scheduling with artist selection</p>
+   1|                                </div>
+   1|                            </div>
+   1|                        </div>
+   1|                        <div class="carousel-controls">
+   1|                            <button class="carousel-nav prev" onclick="rotateCarousel(-1)">
+   1|                                <i class="ri-arrow-left-line"></i>
+   1|                            </button>
+   1|                            <button class="carousel-nav next" onclick="rotateCarousel(1)">
+   1|                                <i class="ri-arrow-right-line"></i>
+   1|                            </button>
+   1|                        </div>
+   1|                        <div class="carousel-indicators">
+   1|                            <span class="indicator active" onclick="goToSlide(0)"></span>
+   1|                            <span class="indicator" onclick="goToSlide(1)"></span>
+   1|                            <span class="indicator" onclick="goToSlide(2)"></span>
+   1|                            <span class="indicator" onclick="goToSlide(3)"></span>
+   1|                            <span class="indicator" onclick="goToSlide(4)"></span>
+   1|                        </div>
+   1|                    </div>
+   1|                    <div class="project-features">
+   1|                        <h3>Key Features</h3>
+   1|                        <div class="features-grid">
+   1|                            <div class="feature-item">
+   1|                                <i class="ri-user-line"></i>
+   1|                                <h4>User Authentication</h4>
+   1|                                <p>Secure login and registration system</p>
+   1|                            </div>
+   1|                            <div class="feature-item">
+   1|                                <i class="ri-calendar-line"></i>
+   1|                                <h4>Appointment Booking</h4>
+   1|                                <p>Easy scheduling with artist selection</p>
+   1|                            </div>
+   1|                            <div class="feature-item">
+   1|                                <i class="ri-image-line"></i>
+   1|                                <h4>Gallery Showcase</h4>
+   1|                                <p>Portfolio of tattoo designs and work</p>
+   1|                            </div>
+   1|                            <div class="feature-item">
+   1|                                <i class="ri-message-line"></i>
+   1|                                <h4>Direct Messaging</h4>
+   1|                                <p>Communication with tattoo artists</p>
+   1|                            </div>
+   1|                        </div>
+   1|                    </div>
+   1|                </div>
+   1|            </div>
+   1|        </div>
+   1|    </div>
+   1|    <!-- Contact Section -->
+   1|    <section id="contact" class="contact">
+   1|        <div class="container">
+   1|            <div class="section-header" data-aos="fade-up">
+   1|                <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+   1|                <p class="section-subtitle">Let's discuss your next project</p>
+   1|            </div>
+   1|            <div class="contact-content">
+   1|                <div class="contact-info" data-aos="fade-right">
+   1|                    <div class="contact-item">
+   1|                        <div class="contact-icon">
+   1|                            <i class="ri-phone-line"></i>
+   1|                        </div>
+   1|                        <div class="contact-details">
+   1|                            <h4>Phone</h4>
+   1|                            <p>0683237489</p>
+   1|                        </div>
+   1|                    </div>
+   1|                    <div class="contact-item">
+   1|                        <div class="contact-icon">
+   1|                            <i class="ri-mail-line"></i>
+   1|                        </div>
+   1|                        <div class="contact-details">
+   1|                            <h4>Email</h4>
+   1|                            <p>pennpenny80@gmail.com</p>
+   1|                        </div>
+   1|                    </div>
+   1|                    <div class="contact-item">
+   1|                        <div class="contact-icon">
+   1|                            <i class="ri-linkedin-box-line"></i>
+   1|                        </div>
+   1|                        <div class="contact-details">
+   1|                            <h4>LinkedIn</h4>
+   1|                            <a href="https://www.linkedin.com/in/sean-penny-0ba173252/" target="_blank">Sean Penny</a>
+   1|                        </div>
+   1|                    </div>
+   1|                    <div class="contact-item">
+   1|                        <div class="contact-icon">
+   1|                            <i class="ri-github-line"></i>
+   1|                        </div>
+   1|                        <div class="contact-details">
+   1|                            <h4>GitHub</h4>
+   1|                            <a href="https://github.com/Seanpenny/Sean_Penn" target="_blank">Sean_Penn</a>
+   1|                        </div>
+   1|                    </div>
+   1|                </div>
+   1|                <div class="contact-form" data-aos="fade-left">
+   1|                    <form id="contactForm">
+   1|                        <div class="form-group">
+   1|                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+   1|                        </div>
+   1|                        <div class="form-group">
+   1|                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+   1|                        </div>
+   1|                        <div class="form-group">
+   1|                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+   1|                        </div>
+   1|                        <div class="form-group">
+   1|                            <textarea id="message" name="message" placeholder="Your Message" rows="6" required></textarea>
+   1|                        </div>
+   1|                        <button type="submit" class="btn btn-primary">
+   1|                            <span>Send Message</span>
+   1|                            <i class="ri-send-plane-line"></i>
+   1|                        </button>
+   1|                    </form>
+   1|                </div>
+   1|            </div>
+   1|        </div>
+   1|    </section>
+   1|    <!-- Footer -->
+   1|    <footer class="footer">
+   1|        <div class="container">
+   1|            <div class="footer-content">
+   1|                <div class="footer-text">
+   1|                    <p>&copy; 2024 Sean Penny. All rights reserved.</p>
+   1|                </div>
+   1|                <div class="footer-social">
+   1|                    <a href="https://www.linkedin.com/in/sean-penny-0ba173252/" target="_blank">
+   1|                        <i class="ri-linkedin-box-line"></i>
+   1|                    </a>
+   1|                    <a href="https://github.com/Seanpenny/Sean_Penn" target="_blank">
+   1|                        <i class="ri-github-line"></i>
+   1|                    </a>
+   1|                    <a href="https://www.notion.so/12ed7f253593806b9ef4fbf29ab28720?v=141d7f25359380e582bf000cfd789c" target="_blank">
+   1|                        <i class="ri-file-text-line"></i>
+   1|                    </a>
+   1|                </div>
+   1|            </div>
+   1|        </div>
+   1|    </footer>
+   1|    <!-- Scroll to Top Button -->
+   1|    <button class="scroll-top" id="scrollTop">
+   1|        <i class="ri-arrow-up-line"></i>
+   1|    </button>
+   1|    <!-- Scripts -->
+   1|    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+   1|    <script src="index.js"></script>
+   1|</body>
+   1|</html>

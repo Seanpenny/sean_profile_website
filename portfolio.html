@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Portfolio - Sean Penny</title>
+	<link rel="stylesheet" href="style.css">
+	<!-- Boxicons link -->
+	<link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+	<!-- Remix icon link -->
+	<link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet"/>
+	<!-- Google font link -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Kenia&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="swiper-bundle.min.css">
+</head>
+<body>
+	<!-- Floating Navigation -->
+	<nav class="floating-nav">
+		<div class="nav-container">
+			<div class="nav-logo">
+				<span class="logo-text">SP</span>
+			</div>
+			<ul class="nav-menu">
+				<li><a href="index.html#home" class="nav-link">Home</a></li>
+				<li><a href="index.html#about" class="nav-link">About</a></li>
+				<li><a href="index.html#services" class="nav-link">Services</a></li>
+				<li><a href="index.html#portfolio" class="nav-link">Portfolio</a></li>
+				<li><a href="index.html#contact" class="nav-link">Contact</a></li>
+			</ul>
+			<div class="nav-toggle">
+				<span></span>
+				<span></span>
+				<span></span>
+			</div>
+		</div>
+	</nav>
+	<section class="portfolio" style="margin-top: 4rem;">
+		<div class="container">
+			<div class="section-header">
+				<h2 class="section-title">All <span class="highlight">Projects</span></h2>
+				<p class="section-subtitle">Browse my complete project portfolio</p>
+				<a href="index.html#portfolio" class="btn btn-primary" style="margin-top: 1.5rem;">Back to Main Site</a>
+			</div>
+			<div class="portfolio-carousel">
+	<div class="carousel-container with-side-controls">
+		<button class="carousel-nav prev" onclick="moveCarousel(-1)">
+			<i class="ri-arrow-left-line"></i>
+		</button>
+		<div class="carousel-track">
+			<!-- Existing four cards ...existing code... -->
+			<div class="portfolio-item" data-project="jobhunt">
+				<div class="portfolio-image" onclick="openProjectModal('jobhunt')" style="cursor:pointer;">
+					<img src="assets/images/ai_jobunt.png" alt="JobHunt AI Agent Splash Screen">
+					<div class="portfolio-overlay">
+						<div class="portfolio-links">
+							<a href="https://github.com/Seanpenny/job-hunt-ai-copilot" target="_blank" rel="noopener" class="portfolio-link"><i class="ri-github-fill"></i></a>
+							<a href="#" class="portfolio-link"><i class="ri-external-link-line"></i></a>
+						</div>
+					</div>
+				</div>
+				<div class="portfolio-content">
+					<h3>JobHunt AI Agent</h3>
+					<p>AI-powered desktop and web application that automates job search, generates tailored CVs and cover letters, and tracks applications</p>
+					<div class="portfolio-tech">
+						<span class="tech-tag">JavaScript</span>
+						<span class="tech-tag">Python</span>
+						<span class="tech-tag">AI/ML</span>
+						<span class="tech-tag">API Integration</span>
+						<span class="tech-tag">Dashboard</span>
+					</div>
+				</div>
+			</div>
+			<div class="portfolio-item" data-project="bradzink">
+				<div class="portfolio-image" onclick="openProjectModal('bradzink')" style="cursor:pointer;">
+					<img src="assets/images/setting page.png" alt="Bradz Ink Mobile App">
+					<div class="portfolio-overlay">
+						<div class="portfolio-links">
+							<a href="#" class="portfolio-link"><i class="ri-github-fill"></i></a>
+							<a href="#" class="portfolio-link"><i class="ri-external-link-line"></i></a>
+						</div>
+					</div>
+				</div>
+				<div class="portfolio-content">
+					<h3>Bradz Ink Mobile App</h3>
+					<p>Mobile application for tattoo parlor with booking and gallery features</p>
+					<div class="portfolio-tech">
+						<span class="tech-tag">Flutter</span>
+						<span class="tech-tag">Dart</span>
+						<span class="tech-tag">Mobile UI/UX</span>
+					</div>
+				</div>
+			</div>
+			<div class="portfolio-item" data-project="burgerpalace">
+				<div class="portfolio-image" onclick="openProjectModal('burgerpalace')" style="cursor:pointer;">
+					<img src="assets/images/sign up.png" alt="Burger Palace Mobile App">
+					<div class="portfolio-overlay">
+						<div class="portfolio-links">
+							<a href="#" class="portfolio-link"><i class="ri-github-fill"></i></a>
+							<a href="#" class="portfolio-link"><i class="ri-external-link-line"></i></a>
+						</div>
+					</div>
+				</div>
+				<div class="portfolio-content">
+					<h3>Burger Palace Mobile App</h3>
+					<p>Food delivery mobile application with menu and ordering system</p>
+					<div class="portfolio-tech">
+						<span class="tech-tag">Flutter</span>
+						<span class="tech-tag">Food Delivery</span>
+						<span class="tech-tag">Payment Integration</span>
+					</div>
+				</div>
+			</div>
+			<div class="portfolio-item" data-project="oemspecgarage">
+				<div class="portfolio-image" onclick="openProjectModal('oemspecgarage')" style="cursor:pointer;">
+					<img src="assets/images/oemspec_home.png" alt="OEM Spec Garage">
+					<div class="portfolio-overlay">
+						<div class="portfolio-links">
+							<a href="#" class="portfolio-link"><i class="ri-github-fill"></i></a>
+							<a href="#" class="portfolio-link"><i class="ri-external-link-line"></i></a>
+						</div>
+					</div>
+				</div>
+				<div class="portfolio-content">
+					<h3>OEM Spec Garage</h3>
+					<p>Automotive parts and service platform for browsing and ordering genuine OEM parts, with service booking features.</p>
+					<div class="portfolio-tech">
+						<span class="tech-tag">HTML5</span>
+						<span class="tech-tag">CSS3</span>
+						<span class="tech-tag">JavaScript</span>
+					</div>
+				</div>
+			</div>
+			<!-- Four new dummy cards moved below carousel -->
+		</div>
+		<button class="carousel-nav next" onclick="moveCarousel(1)">
+			<i class="ri-arrow-right-line"></i>
+		</button>
+	</div>
+</div>
+
+<!-- New row of dummy cards below carousel -->
+<div class="portfolio-extra-row" style="display:flex;gap:32px;margin-top:2.5rem;flex-wrap:nowrap;justify-content:center;">
+	<div class="portfolio-item" data-project="pressurewashing">
+		<div class="portfolio-image" onclick="openProjectModal('pressurewashing')" style="cursor:pointer;">
+			<img src="assets/images/pressurewash_home.png" alt="Pressure Washing Mobile Application">
+			<div class="portfolio-overlay">
+				<div class="portfolio-links">
+					<a href="#" class="portfolio-link"><i class="ri-github-fill"></i></a>
+					<a href="#" class="portfolio-link"><i class="ri-external-link-line"></i></a>
+				</div>
+			</div>
+		</div>
+		<div class="portfolio-content">
+			<h3>Pressure Washing Mobile Application</h3>
+			<p>Mobile app for managing and booking professional pressure washing services for homes, driveways, patios, and more. Features include scheduling, service tracking, and before/after galleries to showcase results.</p>
+			<div class="portfolio-tech">
+				<span class="tech-tag">Flutter</span>
+				<span class="tech-tag">Dart</span>
+				<span class="tech-tag">Mobile App</span>
+			</div>
+		</div>
+	</div>
+	<div class="portfolio-item">
+		<div class="portfolio-image" style="cursor:default;">
+			<img src="assets/images/setting page.png" alt="Dummy Project 2">
+		</div>
+		<div class="portfolio-content">
+			<h3>Dummy Project 2</h3>
+			<p>This is a placeholder for a future project.</p>
+			<div class="portfolio-tech">
+				<span class="tech-tag">JavaScript</span>
+				<span class="tech-tag">API</span>
+			</div>
+		</div>
+	</div>
+	<div class="portfolio-item">
+		<div class="portfolio-image" style="cursor:default;">
+			<img src="assets/images/sign up.png" alt="Dummy Project 3">
+		</div>
+		<div class="portfolio-content">
+			<h3>Dummy Project 3</h3>
+			<p>This is a placeholder for a future project.</p>
+			<div class="portfolio-tech">
+				<span class="tech-tag">Python</span>
+				<span class="tech-tag">Flask</span>
+			</div>
+		</div>
+	</div>
+	<div class="portfolio-item">
+		<div class="portfolio-image" style="cursor:default;">
+			<img src="assets/images/oemspec_home.png" alt="Dummy Project 4">
+		</div>
+		<div class="portfolio-content">
+			<h3>Dummy Project 4</h3>
+			<p>This is a placeholder for a future project.</p>
+			<div class="portfolio-tech">
+				<span class="tech-tag">React</span>
+				<span class="tech-tag">Node.js</span>
+			</div>
+		</div>
+	</div>
+</div>
+		</div>
+	</section>
+<!-- Project Detail Modals (copied from index.html) -->
+<!-- Pressure Washing Modal -->
+<div id="pressurewashing-detail" class="project-detail">
+	<div class="project-hero">
+		<h2>Pressure Washing Mobile Application</h2>
+		<p class="project-subtitle">Professional Pressure Washing Service App</p>
+		<div class="project-tech-stack">
+			<span class="tech-badge">Flutter</span>
+			<span class="tech-badge">Dart</span>
+			<span class="tech-badge">Mobile App</span>
+		</div>
+	</div>
+	<div class="project-showcase">
+		<div class="image-carousel-container">
+			<div class="image-carousel">
+				<div class="carousel-slide active" data-slide="0">
+					<img src="assets/images/pressurewash_home.png" alt="Pressure Washing App Home">
+					<div class="slide-description">
+						<h4>Home Screen</h4>
+						<p>Easy access to book and manage pressure washing services.</p>
+					</div>
+				</div>
+				<div class="carousel-slide" data-slide="1">
+					<img src="assets/images/pressurewash_bookings.png" alt="Bookings">
+					<div class="slide-description">
+						<h4>Before Cleaning</h4>
+						<p>See the condition of surfaces before pressure washing.</p>
+					</div>
+				</div>
+				<div class="carousel-slide" data-slide="2">
+					<img src="assets/images/pressurewash_rewards.png" alt="Rewards">
+					<div class="slide-description">
+						<h4>After Cleaning</h4>
+						<p>Showcase the results after professional cleaning.</p>
+					</div>
+				</div>
+			</div>
+			<div class="carousel-controls">
+				<button class="carousel-nav prev" onclick="rotateCarousel(-1)"><i class="ri-arrow-left-line"></i></button>
+				<button class="carousel-nav next" onclick="rotateCarousel(1)"><i class="ri-arrow-right-line"></i></button>
+			</div>
+			<div class="carousel-indicators">
+				<span class="indicator active" onclick="goToSlide(0)"></span>
+				<span class="indicator" onclick="goToSlide(1)"></span>
+				<span class="indicator" onclick="goToSlide(2)"></span>
+			</div>
+		</div>
+		<div class="project-features">
+			<h3>Key Features</h3>
+			<div class="features-grid">
+				<div class="feature-item">
+					<i class="ri-calendar-check-line"></i>
+					<h4>Service Scheduling</h4>
+					<p>Book and manage appointments for pressure washing services.</p>
+				</div>
+				<div class="feature-item">
+					<i class="ri-image-line"></i>
+					<h4>Before & After Gallery</h4>
+					<p>View and share before/after images of cleaned surfaces.</p>
+				</div>
+				<div class="feature-item">
+					<i class="ri-notification-2-line"></i>
+					<h4>Service Notifications</h4>
+					<p>Get real-time updates and reminders for scheduled services.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div id="projectModal" class="project-modal">
+	<div class="project-modal-content">
+		<div class="project-modal-header">
+			<button class="modal-close-btn" id="modalCloseBtn" onclick="closeProjectModal()">
+				<i class="ri-close-line"></i>
+			</button>
+		</div>
+		<!-- JobHunt AI Agent Project Detail -->
+		<div id="jobhunt-detail" class="project-detail">
+			<div class="project-hero">
+				<h2>JobHunt AI Agent</h2>
+				<p class="project-subtitle">AI-powered Job Search & Application Automation</p>
+				<div class="project-tech-stack">
+					<span class="tech-badge">JavaScript</span>
+					<span class="tech-badge">Python</span>
+					<span class="tech-badge">AI/ML</span>
+					<span class="tech-badge">API Integration</span>
+					<span class="tech-badge">Dashboard</span>
+				</div>
+				<div class="project-links" style="margin-top: 1rem;">
+					<a href="https://github.com/Seanpenny/job-hunt-ai-copilot" target="_blank" rel="noopener" class="portfolio-link" style="font-size:1.2rem;display:inline-flex;align-items:center;gap:0.5em;">
+						<i class="ri-github-fill"></i> View on GitHub
+					</a>
+				</div>
+			</div>
+			<div class="project-showcase">
+				<div class="image-carousel-container">
+					<div class="image-carousel">
+						<div class="carousel-slide active" data-slide="0">
+							<img src="assets/images/ai_jobunt.png" alt="Splash Screen">
+							<div class="slide-description">
+								<h4>Splash Screen</h4>
+								<p>Welcome screen showcasing JobHunt AI Agent branding and a modern interface.</p>
+							</div>
+						</div>
+						<div class="carousel-slide" data-slide="1">
+							<img src="assets/images/home_screen.png" alt="Home Screen">
+							<div class="slide-description">
+								<h4>Home Screen</h4>
+								<p>Main dashboard showing aggregated job listings from multiple sources.</p>
+							</div>
+						</div>
+						<div class="carousel-slide" data-slide="2">
+							<img src="assets/images/cv_genrating.png" alt="CV Generation">
+							<div class="slide-description">
+								<h4>CV Generation</h4>
+								<p>Automatically generates tailored, professional CVs for each job application.</p>
+							</div>
+						</div>
+					</div>
+					<div class="carousel-controls">
+						<button class="carousel-nav prev" onclick="rotateCarousel(-1)">
+							<i class="ri-arrow-left-line"></i>
+						</button>
+						<button class="carousel-nav next" onclick="rotateCarousel(1)">
+							<i class="ri-arrow-right-line"></i>
+						</button>
+					</div>
+					<div class="carousel-indicators">
+						<span class="indicator active" onclick="goToSlide(0)"></span>
+						<span class="indicator" onclick="goToSlide(1)"></span>
+						<span class="indicator" onclick="goToSlide(2)"></span>
+					</div>
+				</div>
+				<div class="project-features">
+					<h3>Key Features</h3>
+					<div class="features-grid">
+						<div class="feature-item">
+							<i class="ri-search-line"></i>
+							<h4>Job Aggregation</h4>
+							<p>Aggregates job listings from multiple sources</p>
+						</div>
+						<div class="feature-item">
+							<i class="ri-brain-line"></i>
+							<h4>AI Matching</h4>
+							<p>Matches jobs to your skills and scores their fit</p>
+						</div>
+						<div class="feature-item">
+							<i class="ri-file-text-line"></i>
+							<h4>CV & Cover Letter Generation</h4>
+							<p>Creates tailored, professional documents for each job</p>
+						</div>
+						<div class="feature-item">
+							<i class="ri-dashboard-line"></i>
+							<h4>Application Tracking</h4>
+							<p>Dashboard to track all applications</p>
+						</div>
+						<div class="feature-item">
+							<i class="ri-download-line"></i>
+							<h4>Download Options</h4>
+							<p>Download CVs as PDF, Word, or copy to clipboard</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Bradz Ink Project Detail -->
+		<div id="bradzink-detail" class="project-detail">
+			<div class="project-hero">
+				<h2>Bradz Ink Mobile App</h2>
+				<p class="project-subtitle">Tattoo Parlor Mobile Application</p>
+				<div class="project-tech-stack">
+					<span class="tech-badge">Flutter</span>
+					<span class="tech-badge">Dart</span>
+					<span class="tech-badge">Firebase</span>
+					<span class="tech-badge">Mobile UI/UX</span>
+				</div>
+				<div class="portfolio-item" data-project="pressurewashing">
+					<div class="portfolio-image" onclick="openProjectModal('pressurewashing')" style="cursor:pointer;">
+						<img src="assets/images/pressure_washing.png" alt="Pressure Washing Service">
+						<div class="portfolio-overlay">
+							<div class="portfolio-links">
+								<a href="#" class="portfolio-link"><i class="ri-github-fill"></i></a>
+								<a href="#" class="portfolio-link"><i class="ri-external-link-line"></i></a>
+							</div>
+						</div>
+					</div>
+					<div class="portfolio-content">
+						<h3>Pressure Washing Service</h3>
+						<p>Professional pressure washing for homes, driveways, patios, and more. Restore surfaces to like-new condition!</p>
+						<div class="portfolio-tech">
+							<span class="tech-tag">Service</span>
+							<span class="tech-tag">Cleaning</span>
+							<span class="tech-tag">Residential</span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="project-showcase">
+				<div class="image-carousel-container">
+					<div class="image-carousel">
+						<div class="carousel-slide active" data-slide="0">
+							<img src="assets/images/setting page.png" alt="Splash Screen">
+							<div class="slide-description">
+								<h4>Splash Screen</h4>
+								<p>Welcoming screen with Bradz Ink branding and logo animation</p>
+							</div>
+						</div>
+						<div class="carousel-slide" data-slide="1">
+							<img src="assets/images/sign up.png" alt="Settings Page">
+							<div class="slide-description">
+								<h4>Settings Page</h4>
+								<p>User preferences and app configuration options</p>
+							</div>
+						</div>
+						<div class="carousel-slide" data-slide="2">
+							<img src="assets/images/MANAVLOGO.png" alt="Home Page">
+							<div class="slide-description">
+								<h4>Home Page</h4>
+								<p>Main dashboard with featured tattoos and artist profiles</p>
+							</div>
+						</div>
+						<div class="carousel-slide" data-slide="3">
+							<img src="assets/images/cvp.png" alt="Gallery Page">
+							<div class="slide-description">
+								<h4>Gallery Page</h4>
+								<p>Portfolio of completed tattoo work and designs</p>
+							</div>
+						</div>
+						<div class="carousel-slide" data-slide="4">
+							<img src="assets/images/circle-5090539_1280.jpg" alt="Booking Page">
+							<div class="slide-description">
+								<h4>Booking Page</h4>
+								<p>Appointment scheduling with artist selection</p>
+							</div>
+						</div>
+					</div>
+					<div class="carousel-controls">
+						<button class="carousel-nav prev" onclick="rotateCarousel(-1)">
+							<i class="ri-arrow-left-line"></i>
+						</button>
+						<button class="carousel-nav next" onclick="rotateCarousel(1)">
+							<i class="ri-arrow-right-line"></i>
+						</button>
+					</div>
+					<div class="carousel-indicators">
+						<span class="indicator active" onclick="goToSlide(0)"></span>
+						<span class="indicator" onclick="goToSlide(1)"></span>
+						<span class="indicator" onclick="goToSlide(2)"></span>
+						<span class="indicator" onclick="goToSlide(3)"></span>
+						<span class="indicator" onclick="goToSlide(4)"></span>
+					</div>
+				</div>
+				<div class="project-features">
+					<h3>Key Features</h3>
+					<div class="features-grid">
+						<div class="feature-item">
+							<i class="ri-user-line"></i>
+							<h4>User Authentication</h4>
+							<p>Secure login and registration system</p>
+						</div>
+						<div class="feature-item">
+							<i class="ri-calendar-line"></i>
+							<h4>Appointment Booking</h4>
+							<p>Easy scheduling with artist selection</p>
+						</div>
+						<div class="feature-item">
+							<i class="ri-image-line"></i>
+							<h4>Gallery Showcase</h4>
+							<p>Portfolio of tattoo designs and work</p>
+						</div>
+						<div class="feature-item">
+							<i class="ri-message-line"></i>
+							<h4>Direct Messaging</h4>
+							<p>Communication with tattoo artists</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Burger Palace Project Detail -->
+		<div id="burgerpalace-detail" class="project-detail">
+			<div class="project-hero">
+				<h2>Burger Palace Mobile App</h2>
+				<p class="project-subtitle">Food Delivery Application</p>
+				<div class="project-tech-stack">
+					<span class="tech-badge">Flutter</span>
+					<span class="tech-badge">Dart</span>
+					<span class="tech-badge">Payment Integration</span>
+				</div>
+			</div>
+			<div class="project-showcase">
+				<div class="image-carousel-container">
+					<div class="image-carousel">
+						<div class="carousel-slide active" data-slide="0">
+							<img src="assets/images/sign up.png" alt="Splash Screen">
+							<div class="slide-description">
+								<h4>Splash Screen</h4>
+								<p>Welcome screen for Burger Palace app</p>
+							</div>
+						</div>
+						<div class="carousel-slide" data-slide="1">
+							<img src="assets/images/cvp.png" alt="Menu Page">
+							<div class="slide-description">
+								<h4>Menu Page</h4>
+								<p>Browse the full menu and select items</p>
+							</div>
+						</div>
+						<div class="carousel-slide" data-slide="2">
+							<img src="assets/images/setting page.png" alt="Order Page">
+							<div class="slide-description">
+								<h4>Order Page</h4>
+								<p>Place your order and customize your meal</p>
+							</div>
+						</div>
+					</div>
+					<div class="carousel-controls">
+						<button class="carousel-nav prev" onclick="rotateCarousel(-1)">
+							<i class="ri-arrow-left-line"></i>
+						</button>
+						<button class="carousel-nav next" onclick="rotateCarousel(1)">
+							<i class="ri-arrow-right-line"></i>
+						</button>
+					</div>
+					<div class="carousel-indicators">
+						<span class="indicator active" onclick="goToSlide(0)"></span>
+						<span class="indicator" onclick="goToSlide(1)"></span>
+						<span class="indicator" onclick="goToSlide(2)"></span>
+					</div>
+				</div>
+				<div class="project-features">
+					<h3>Key Features</h3>
+					<div class="features-grid">
+						<div class="feature-item">
+							<i class="ri-restaurant-line"></i>
+							<h4>Menu Browsing</h4>
+							<p>Explore a wide variety of food items</p>
+						</div>
+						<div class="feature-item">
+							<i class="ri-shopping-cart-line"></i>
+							<h4>Order Placement</h4>
+							<p>Easy and fast order placement</p>
+						</div>
+						<div class="feature-item">
+							<i class="ri-bank-card-line"></i>
+							<h4>Payment Processing</h4>
+							<p>Secure and seamless payment integration</p>
+						</div>
+						<div class="feature-item">
+							<i class="ri-truck-line"></i>
+							<h4>Order Tracking</h4>
+							<p>Track your order in real time</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- OEM Spec Garage Project Detail -->
+		<div id="oemspecgarage-detail" class="project-detail">
+			<div class="project-hero">
+				<h2>OEM Spec Garage</h2>
+				<p class="project-subtitle">Automotive Parts & Service Platform</p>
+				<div class="project-tech-stack">
+					<span class="tech-badge">HTML5</span>
+					<span class="tech-badge">CSS3</span>
+				</div>
+			</div>
+			<div class="project-showcase">
+				<div class="image-carousel-container">
+					<div class="image-carousel">
+						<div class="carousel-slide active" data-slide="0">
+							<img src="assets/images/oemspec_home.png" alt="OEM Spec Garage Home">
+							<div class="slide-description">
+								<h4>Home</h4>
+								<p>OEM Spec Garage Home Screen</p>
+							</div>
+						</div>
+						<div class="carousel-slide" data-slide="1">
+							<img src="assets/images/oem_about.png" alt="About OEM Spec Garage">
+							<div class="slide-description">
+								<h4>About</h4>
+								<p>About the platform and its services</p>
+							</div>
+						</div>
+						<div class="carousel-slide" data-slide="2">
+							<img src="assets/images/oem_shop.png" alt="OEM Spec Garage Shop">
+							<div class="slide-description">
+								<h4>Shop</h4>
+								<p>Shop for OEM parts and accessories</p>
+							</div>
+						</div>
+					</div>
+					<div class="carousel-controls">
+						<button class="carousel-nav prev" onclick="rotateCarousel(-1)">
+							<i class="ri-arrow-left-line"></i>
+						</button>
+						<button class="carousel-nav next" onclick="rotateCarousel(1)">
+							<i class="ri-arrow-right-line"></i>
+						</button>
+					</div>
+					<div class="carousel-indicators">
+						<span class="indicator active" onclick="goToSlide(0)"></span>
+						<span class="indicator" onclick="goToSlide(1)"></span>
+						<span class="indicator" onclick="goToSlide(2)"></span>
+					</div>
+				</div>
+				<div class="project-features">
+					<h3>Key Features</h3>
+					<div class="features-grid">
+						<div class="feature-item">
+							<i class="ri-tools-line"></i>
+							<h4>OEM Parts Catalog</h4>
+							<p>Browse and order genuine OEM parts</p>
+						</div>
+						<div class="feature-item">
+							<i class="ri-tools-line"></i>
+							<h4>Service Booking</h4>
+							<p>Book automotive services and repairs</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+</body>
+<script src="index.js"></script>
+<script src="swiper-bundle.min.js"></script>
+<script>
+  var swiper = new Swiper('.swiper-container', {
+    effect: 'coverflow',
+    grabCursor: true,
+    centeredSlides: true,
+    slidesPerView: 'auto',
+    coverflowEffect: {
+      rotate: 50,
+      stretch: 0,
+      depth: 100,
+      modifier: 1,
+      slideShadows: true,
+    },
+    pagination: {
+      el: '.swiper-pagination',
+    },
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+  });
+</script>
+</html>

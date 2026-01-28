@@ -1,0 +1,26 @@
+{
+  "name": "sean-penny-portfolio",
+  "version": "1.0.0",
+  "description": "Sean Penny's professional portfolio website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve . -p 8080",
+    "build": "echo 'Static site - no build step required'",
+    "start": "npx serve . -p 8080",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "portfolio",
+    "software-engineer",
+    "web-development",
+    "mobile-development"
+  ],
+  "author": "Sean Penny",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.5"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
